@@ -1,10 +1,11 @@
 # Tossy — bản dùng thử / trial builds
 
 Tossy gửi file, thư mục, chữ và clipboard thẳng giữa các máy trong cùng mạng.
-Không cloud, không tài khoản, không cần Internet.
+Không cloud, không tài khoản, không cần Internet (chỉ nút kiểm tra bản mới hỏi GitHub).
 
 *Tossy sends files, folders, text and the clipboard straight between computers on
-the same network. No cloud, no account, no Internet needed.*
+the same network. No cloud, no account, no Internet needed (only the
+update button asks GitHub).*
 
 Kho này chỉ chứa **bộ cài**. Tải ở [Releases](../../releases/latest).
 *This repository holds the **installers** only. Get them from [Releases](../../releases/latest).*
@@ -31,6 +32,10 @@ Kiểm tệp tải về bằng `SHA256SUMS`. *Check a download against `SHA256SU
 3. Chọn máy, thả file vào, bấm Gửi. Máy kia phải bấm Chấp nhận.
    *Choose the device, drop files, press Send. The other side accepts.*
 
+Không thấy máy kia? Nhập mã của nó (ở **Settings** máy kia) vào ô dưới danh sách
+máy. *Device not listed? Type its code, shown in its **Settings**, under the
+device list.*
+
 Điện thoại không cần cài: vào mục **Browser**, quét mã QR.
 *A phone needs no app: open **Browser** and scan the QR code.*
 
@@ -52,9 +57,8 @@ Các bộ cài **chưa được ký số**, nên lần đầu hệ điều hành
 
 - Mạng khách (quán cà phê, khách sạn) thường chặn các máy thấy nhau.
   *Guest networks often keep devices apart.*
-- Thông báo vừa nhận file có thể che nút Gửi; bấm Dismiss để tắt.
-  *The notice after receiving can cover Send; press Dismiss.*
-- Chưa tự cập nhật: bản mới phải tải và cài tay. *No automatic updates yet.*
+- Chưa tự cập nhật: bấm **Check for updates** ở Settings, rồi tải và cài tay.
+  *No automatic updates: press **Check for updates** in Settings, then download it.*
 - Trên Linux, clipboard không tự chia sẻ; gửi bằng tay được.
   *On Linux the clipboard is not shared automatically; sending it by hand works.*
 - Tám bản dịch (trừ Anh, Việt) do AI dịch, chưa được người bản ngữ đọc lại.
