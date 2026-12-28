@@ -29,6 +29,8 @@ Kiểm tệp tải về bằng `SHA256SUMS`. *Check a download against `SHA256SU
 2. Khi hệ điều hành hỏi, **cho phép** Tossy dùng mạng nội bộ; nếu không, các máy
    không thấy nhau. *When asked, **allow** Tossy on the local network, or the
    computers cannot see each other.*
+   Trên Windows, nếu Tossy báo bị tường lửa chặn, bấm **Allow Tossy**.
+   *On Windows, if Tossy says the firewall blocks it, press **Allow Tossy**.*
 3. Chọn máy, thả file vào, bấm Gửi. Máy kia phải bấm Chấp nhận.
    *Choose the device, drop files, press Send. The other side accepts.*
 
@@ -59,8 +61,10 @@ Các bộ cài **chưa được ký số**, nên lần đầu hệ điều hành
   *Guest networks often keep devices apart.*
 - Chưa tự cập nhật: bấm **Check for updates** ở Settings, rồi tải và cài tay.
   *No automatic updates: press **Check for updates** in Settings, then download it.*
-- Trên Linux, clipboard không tự chia sẻ; gửi bằng tay được.
-  *On Linux the clipboard is not shared automatically; sending it by hand works.*
+- Trên Linux dùng Wayland, clipboard không tự chia sẻ; gửi bằng tay được.
+  *On Linux with Wayland the clipboard is not shared automatically; sending it by hand works.*
+- AppImage cần `libgles2`; desktop Linux thường có sẵn, thiếu thì `sudo apt install libgles2`.
+  *The AppImage needs `libgles2`, which most Linux desktops already have.*
 - Tám bản dịch (trừ Anh, Việt) do AI dịch, chưa được người bản ngữ đọc lại.
   *Eight of the ten languages are AI-translated and not yet reviewed.*
 
