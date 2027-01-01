@@ -34,6 +34,10 @@ Kiểm tệp tải về bằng `SHA256SUMS`. *Check a download against `SHA256SU
 3. Chọn máy, thả file vào, bấm Gửi. Máy kia phải bấm Chấp nhận.
    *Choose the device, drop files, press Send. The other side accepts.*
 
+Gửi nhanh: đặt một phím tắt ở **Settings**, rồi bấm nó trong bất kỳ ứng dụng nào để
+gửi thứ vừa copy. *Quick send: set a shortcut in **Settings**, then press it in any
+app to send what you just copied.*
+
 Không thấy máy kia? Nhập mã của nó (ở **Settings** máy kia) vào ô dưới danh sách
 máy. *Device not listed? Type its code, shown in its **Settings**, under the
 device list.*
@@ -63,8 +67,10 @@ Các bộ cài **chưa được ký số**, nên lần đầu hệ điều hành
   *No automatic updates: press **Check for updates** in Settings, then download it.*
 - Trên Linux dùng Wayland, clipboard không tự chia sẻ; gửi bằng tay được.
   *On Linux with Wayland the clipboard is not shared automatically; sending it by hand works.*
-- AppImage cần `libgles2`; desktop Linux thường có sẵn, thiếu thì `sudo apt install libgles2`.
-  *The AppImage needs `libgles2`, which most Linux desktops already have.*
+- AppImage cần vài thư viện đồ hoạ mà desktop Linux thường có sẵn; thiếu thì
+  `sudo apt install libgles2 libegl1 libgbm1 libwayland-client0`.
+  *The AppImage needs a few graphics libraries most Linux desktops already have.*
+- Trên Windows, đóng Tossy trước khi gỡ cài đặt. *On Windows, quit Tossy before uninstalling it.*
 - Tám bản dịch (trừ Anh, Việt) do AI dịch, chưa được người bản ngữ đọc lại.
   *Eight of the ten languages are AI-translated and not yet reviewed.*
 
